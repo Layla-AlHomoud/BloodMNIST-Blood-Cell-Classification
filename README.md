@@ -1,6 +1,6 @@
 # BloodMNIST: Blood Cell Classification — MATH506 Group Project
 
-**[Hessah Alqahtani](https://github.com/hessamohamad1200-dev) · [Layla Al Homoud](https://github.com/laylaalhomoud-gif) · [Rawad Alshubber](https://github.com/DevRawad)**  
+**[Hessah Alqahtani](https://github.com/hessamohamad1200-dev) · [Layla Al Homoud](https://github.com/Layla-AlHomoud) · [Rawad Alshubber](https://github.com/DevRawad)**  
 King Fahd University of Petroleum & Minerals (KFUPM) · Group 7
 
 ## Final Project Submission
@@ -20,7 +20,7 @@ BloodMNIST is an eight-class blood-cell image classification dataset in [MedMNIS
 | Contributor | Role | Work |
 |---|---|---|
 | **[Hessah Alqahtani](https://github.com/hessamohamad1200-dev)** | Project lead / Person 1 | Discovery, data loading, audit, duplicate removal and preprocessing |
-| **[Layla Al Homoud](https://github.com/laylaalhomoud-gif)** | Person 2 | Exploratory Data Analysis, model planning, Random Forest training and validation |
+| **[Layla Al Homoud](https://github.com/Layla-AlHomoud)** | Person 2 | Exploratory Data Analysis, model planning, Random Forest training and validation |
 | **[Rawad Alshubber](https://github.com/DevRawad)** | Person 3 | CNN architecture and training, test evaluation, model comparison and conclusions |
 
 For the team GitHub profiles provided by the group and contribution instructions, see [CONTRIBUTORS.md](CONTRIBUTORS.md). GitHub's automatically generated contributors graph only shows qualifying Git commits; it is not controlled by this table.
