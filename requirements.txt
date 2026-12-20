@@ -1,0 +1,9 @@
+# Install in Colab when needed; medmnist is also installed by the notebook
+medmnist==3.0.2
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+torch

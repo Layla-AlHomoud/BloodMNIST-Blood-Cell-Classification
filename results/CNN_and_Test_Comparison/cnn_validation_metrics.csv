@@ -1,0 +1,5 @@
+metric,value,source,split
+accuracy,0.9415,attached_notebook_cell_68,validation
+macro_f1,0.9323,attached_notebook_cell_68,validation
+weighted_f1,0.9415,attached_notebook_cell_68,validation
+balanced_accuracy,0.9295,attached_notebook_cell_68,validation

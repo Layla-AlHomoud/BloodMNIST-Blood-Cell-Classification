@@ -1,0 +1,5 @@
+metric,random_forest,cnn,split,test_size,source
+Accuracy,0.8384,0.9265,cleaned_test,3415,attached_notebook_cell_72
+Balanced accuracy,0.7955,0.9096,cleaned_test,3415,attached_notebook_cell_72
+Macro F1,0.8134,0.9132,cleaned_test,3415,attached_notebook_cell_72
+Weighted F1,0.8358,0.9269,cleaned_test,3415,attached_notebook_cell_72

@@ -1,0 +1,169 @@
+epoch: 0 | 
+Train loss: 1.2603 | Train acc: 52.92% Val loss: 0.9467 | Val acc:  66.00%
+epoch: 1 | 
+Train loss: 0.8994 | Train acc: 67.73% Val loss: 0.7672 | Val acc:  72.50%
+epoch: 2 | 
+Train loss: 0.7406 | Train acc: 74.11% Val loss: 0.5840 | Val acc:  79.17%
+epoch: 3 | 
+Train loss: 0.5611 | Train acc: 80.25% Val loss: 0.4990 | Val acc:  82.27%
+epoch: 4 | 
+Train loss: 0.4873 | Train acc: 82.96% Val loss: 0.4353 | Val acc:  84.96%
+epoch: 5 | 
+Train loss: 0.4450 | Train acc: 84.21% Val loss: 0.4294 | Val acc:  85.31%
+epoch: 6 | 
+Train loss: 0.3951 | Train acc: 86.36% Val loss: 0.3746 | Val acc:  85.96%
+epoch: 7 | 
+Train loss: 0.3744 | Train acc: 86.59% Val loss: 0.3658 | Val acc:  87.07%
+epoch: 8 | 
+Train loss: 0.3563 | Train acc: 87.53% Val loss: 0.4009 | Val acc:  86.13%
+epoch: 9 | 
+Train loss: 0.3300 | Train acc: 88.44% Val loss: 0.3259 | Val acc:  88.82%
+epoch: 10 | 
+Train loss: 0.3150 | Train acc: 88.89% Val loss: 0.3249 | Val acc:  88.30%
+epoch: 11 | 
+Train loss: 0.2965 | Train acc: 89.55% Val loss: 0.4046 | Val acc:  86.02%
+epoch: 12 | 
+Train loss: 0.2883 | Train acc: 89.44% Val loss: 0.2863 | Val acc:  90.17%
+epoch: 13 | 
+Train loss: 0.2719 | Train acc: 90.38% Val loss: 0.2908 | Val acc:  89.88%
+epoch: 14 | 
+Train loss: 0.2657 | Train acc: 90.76% Val loss: 0.3115 | Val acc:  89.29%
+epoch: 15 | 
+Train loss: 0.2549 | Train acc: 91.12% Val loss: 0.2958 | Val acc:  89.29%
+epoch: 16 | 
+Train loss: 0.2389 | Train acc: 91.59% Val loss: 0.2901 | Val acc:  90.64%
+epoch: 17 | 
+Train loss: 0.2274 | Train acc: 91.92% Val loss: 0.2572 | Val acc:  91.75%
+epoch: 18 | 
+Train loss: 0.2243 | Train acc: 91.88% Val loss: 0.2742 | Val acc:  90.58%
+epoch: 19 | 
+Train loss: 0.2090 | Train acc: 92.39% Val loss: 0.2501 | Val acc:  91.69%
+epoch: 20 | 
+Train loss: 0.2191 | Train acc: 92.07% Val loss: 0.2477 | Val acc:  91.81%
+epoch: 21 | 
+Train loss: 0.1961 | Train acc: 92.90% Val loss: 0.2458 | Val acc:  92.04%
+epoch: 22 | 
+Train loss: 0.2008 | Train acc: 92.97% Val loss: 0.2692 | Val acc:  91.05%
+epoch: 23 | 
+Train loss: 0.1859 | Train acc: 93.37% Val loss: 0.2667 | Val acc:  90.99%
+epoch: 24 | 
+Train loss: 0.1779 | Train acc: 93.62% Val loss: 0.2706 | Val acc:  91.52%
+epoch: 25 | 
+Train loss: 0.1691 | Train acc: 94.07% Val loss: 0.2832 | Val acc:  91.81%
+epoch: 26 | 
+Train loss: 0.1675 | Train acc: 93.95% Val loss: 0.2307 | Val acc:  93.21%
+epoch: 27 | 
+Train loss: 0.1552 | Train acc: 94.51% Val loss: 0.2379 | Val acc:  92.98%
+epoch: 28 | 
+Train loss: 0.1536 | Train acc: 94.42% Val loss: 0.2316 | Val acc:  93.80%
+epoch: 29 | 
+Train loss: 0.1537 | Train acc: 94.42% Val loss: 0.2321 | Val acc:  92.98%
+epoch: 30 | 
+Train loss: 0.1402 | Train acc: 95.04% Val loss: 0.2452 | Val acc:  92.98%
+epoch: 31 | 
+Train loss: 0.1363 | Train acc: 95.28% Val loss: 0.2724 | Val acc:  91.69%
+epoch: 32 | 
+Epoch 33: LR reduced from 0.0005 to 0.00025
+Train loss: 0.1357 | Train acc: 95.01% Val loss: 0.2367 | Val acc:  92.86%
+epoch: 33 | 
+Train loss: 0.0998 | Train acc: 96.55% Val loss: 0.2502 | Val acc:  92.57%
+epoch: 34 | 
+Train loss: 0.0945 | Train acc: 96.71% Val loss: 0.2504 | Val acc:  92.57%
+epoch: 35 | 
+Train loss: 0.0928 | Train acc: 96.69% Val loss: 0.2494 | Val acc:  93.86%
+epoch: 36 | 
+Train loss: 0.0897 | Train acc: 96.89% Val loss: 0.2433 | Val acc:  93.86%
+epoch: 37 | 
+Train loss: 0.0818 | Train acc: 97.12% Val loss: 0.2372 | Val acc:  93.45%
+epoch: 38 | 
+Epoch 39: LR reduced from 0.00025 to 0.000125
+Train loss: 0.0798 | Train acc: 97.09% Val loss: 0.2599 | Val acc:  93.50%
+epoch: 39 | 
+Train loss: 0.0685 | Train acc: 97.73% Val loss: 0.2386 | Val acc:  94.15%
+epoch: 40 | 
+Train loss: 0.0653 | Train acc: 97.82% Val loss: 0.2564 | Val acc:  93.50%
+epoch: 41 | 
+Train loss: 0.0654 | Train acc: 97.86% Val loss: 0.2474 | Val acc:  93.21%
+epoch: 42 | 
+Train loss: 0.0630 | Train acc: 98.00% Val loss: 0.2439 | Val acc:  93.45%
+epoch: 43 | 
+Train loss: 0.0614 | Train acc: 98.01% Val loss: 0.2576 | Val acc:  93.45%
+epoch: 44 | 
+Epoch 45: LR reduced from 0.000125 to 6.25e-05
+Train loss: 0.0599 | Train acc: 98.18% Val loss: 0.2456 | Val acc:  93.62%
+epoch: 45 | 
+Train loss: 0.0529 | Train acc: 98.44% Val loss: 0.2509 | Val acc:  93.68%
+epoch: 46 | 
+Train loss: 0.0516 | Train acc: 98.54% Val loss: 0.2577 | Val acc:  93.45%
+epoch: 47 | 
+Train loss: 0.0503 | Train acc: 98.49% Val loss: 0.2518 | Val acc:  93.62%
+epoch: 48 | 
+Train loss: 0.0503 | Train acc: 98.46% Val loss: 0.2536 | Val acc:  93.50%
+epoch: 49 | 
+Train loss: 0.0497 | Train acc: 98.65% Val loss: 0.2523 | Val acc:  93.45%
+epoch: 50 | 
+Epoch 51: LR reduced from 6.25e-05 to 3.125e-05
+Train loss: 0.0483 | Train acc: 98.57% Val loss: 0.2591 | Val acc:  93.68%
+epoch: 51 | 
+Train loss: 0.0451 | Train acc: 98.74% Val loss: 0.2571 | Val acc:  93.86%
+epoch: 52 | 
+Train loss: 0.0448 | Train acc: 98.75% Val loss: 0.2566 | Val acc:  93.86%
+epoch: 53 | 
+Train loss: 0.0442 | Train acc: 98.84% Val loss: 0.2571 | Val acc:  93.74%
+epoch: 54 | 
+Train loss: 0.0434 | Train acc: 98.82% Val loss: 0.2584 | Val acc:  93.62%
+epoch: 55 | 
+Train loss: 0.0440 | Train acc: 98.79% Val loss: 0.2624 | Val acc:  93.56%
+epoch: 56 | 
+Epoch 57: LR reduced from 3.125e-05 to 1.5625e-05
+Train loss: 0.0431 | Train acc: 98.86% Val loss: 0.2640 | Val acc:  93.68%
+epoch: 57 | 
+Train loss: 0.0407 | Train acc: 98.95% Val loss: 0.2602 | Val acc:  93.80%
+epoch: 58 | 
+Train loss: 0.0406 | Train acc: 98.99% Val loss: 0.2614 | Val acc:  93.62%
+epoch: 59 | 
+Train loss: 0.0403 | Train acc: 98.97% Val loss: 0.2620 | Val acc:  93.45%
+epoch: 60 | 
+Train loss: 0.0404 | Train acc: 98.95% Val loss: 0.2638 | Val acc:  93.74%
+epoch: 61 | 
+Train loss: 0.0403 | Train acc: 99.01% Val loss: 0.2650 | Val acc:  93.39%
+epoch: 62 | 
+Epoch 63: LR reduced from 1.5625e-05 to 7.8125e-06
+Train loss: 0.0400 | Train acc: 98.97% Val loss: 0.2634 | Val acc:  93.97%
+epoch: 63 | 
+Train loss: 0.0389 | Train acc: 99.06% Val loss: 0.2648 | Val acc:  93.68%
+epoch: 64 | 
+Train loss: 0.0386 | Train acc: 99.06% Val loss: 0.2637 | Val acc:  93.74%
+epoch: 65 | 
+Train loss: 0.0386 | Train acc: 99.04% Val loss: 0.2645 | Val acc:  93.74%
+epoch: 66 | 
+Train loss: 0.0385 | Train acc: 99.02% Val loss: 0.2668 | Val acc:  93.68%
+epoch: 67 | 
+Train loss: 0.0384 | Train acc: 99.07% Val loss: 0.2666 | Val acc:  93.39%
+epoch: 68 | 
+Epoch 69: LR reduced from 7.8125e-06 to 3.90625e-06
+Train loss: 0.0382 | Train acc: 99.05% Val loss: 0.2656 | Val acc:  93.86%
+epoch: 69 | 
+Train loss: 0.0378 | Train acc: 99.05% Val loss: 0.2668 | Val acc:  93.50%
+epoch: 70 | 
+Train loss: 0.0377 | Train acc: 99.09% Val loss: 0.2666 | Val acc:  93.62%
+epoch: 71 | 
+Train loss: 0.0376 | Train acc: 99.11% Val loss: 0.2666 | Val acc:  93.56%
+epoch: 72 | 
+Train loss: 0.0376 | Train acc: 99.10% Val loss: 0.2669 | Val acc:  93.56%
+epoch: 73 | 
+Train loss: 0.0375 | Train acc: 99.12% Val loss: 0.2666 | Val acc:  93.68%
+epoch: 74 | 
+Epoch 75: LR reduced from 3.90625e-06 to 1.95313e-06
+Train loss: 0.0375 | Train acc: 99.09% Val loss: 0.2668 | Val acc:  93.50%
+epoch: 75 | 
+Train loss: 0.0372 | Train acc: 99.12% Val loss: 0.2667 | Val acc:  93.68%
+epoch: 76 | 
+Train loss: 0.0372 | Train acc: 99.11% Val loss: 0.2669 | Val acc:  93.68%
+epoch: 77 | 
+Train loss: 0.0371 | Train acc: 99.10% Val loss: 0.2672 | Val acc:  93.50%
+epoch: 78 | 
+Train loss: 0.0371 | Train acc: 99.13% Val loss: 0.2668 | Val acc:  93.68%
+epoch: 79 | 
+Train loss: 0.0371 | Train acc: 99.10% Val loss: 0.2671 | Val acc:  93.62%
+Restored epoch 40 | Best val accuracy: 94.15%

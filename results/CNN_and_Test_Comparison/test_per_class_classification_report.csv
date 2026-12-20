@@ -1,0 +1,17 @@
+model,class_name,precision,recall,f1_score,support
+Random Forest,basophil,0.790,0.548,0.647,241
+Random Forest,eosinophil,0.908,0.907,0.907,622
+Random Forest,erythroblast,0.924,0.826,0.873,311
+Random Forest,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",0.626,0.803,0.703,579
+Random Forest,lymphocyte,0.850,0.819,0.834,243
+Random Forest,monocyte,0.849,0.514,0.640,284
+Random Forest,neutrophil,0.866,0.949,0.905,665
+Random Forest,platelet,0.996,0.998,0.997,470
+CNN,basophil,0.868,0.822,0.844,241
+CNN,eosinophil,0.993,0.982,0.988,622
+CNN,erythroblast,0.950,0.916,0.933,311
+CNN,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",0.811,0.889,0.848,579
+CNN,lymphocyte,0.906,0.914,0.910,243
+CNN,monocyte,0.837,0.796,0.816,284
+CNN,neutrophil,0.980,0.958,0.969,665
+CNN,platelet,0.996,1.000,0.998,470

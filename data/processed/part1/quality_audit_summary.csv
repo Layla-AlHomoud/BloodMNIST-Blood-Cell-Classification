@@ -1,0 +1,11 @@
+finding,value,source_cell
+train_duplicate_images_before,8,14
+train_duplicate_images_after,0,14
+cross_split_overlap_train_val_before,3,14
+cross_split_overlap_train_test_before,5,14
+cross_split_overlap_val_test_before,1,14
+cross_split_overlaps_after,0,14
+conflicting_image_groups,1,14
+images_quarantined,2,14
+missing_pixel_values_all_splits,0,14
+constant_images_all_splits,0,14

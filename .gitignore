@@ -1,0 +1,18 @@
+# Local runtime and caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+.cache/
+# Large raw datasets / transient model checkpoints
+data/raw/*.npz
+*.pt
+*.pth
+*.ckpt
+# Keep the bundled Random Forest model under 100MB
+!models/random_forest.joblib
